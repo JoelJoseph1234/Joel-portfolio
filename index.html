@@ -10,47 +10,51 @@
     name="description"
     content="Joel Joseph is a data analyst specializing in data analysis, visualization, statistical modeling, Excel, SQL, Python, Tableau and Power BI."
 >
-
+<link
+    rel="icon"
+    type="image/png"
+    href="Images/logo.png"
+>
     <link rel="stylesheet" href="Style.css">
 </head>
 
 <body>
 
-    <header>
-<nav>
+  <header class="navbar">
 
-    <h2>Joe The Analyst</h2>
+<a href="index.html" class="logo">
+    <img
+        src="Images/logo.png"
+        alt="Joe Analytics logo"
+    >
+</a>
 
-    <button class="menu-toggle" id="menu-toggle">
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+    >
         ☰
     </button>
 
-    <ul id="nav-menu">
 
-        <li>
-            <a href="#home">Home</a>
-        </li>
+    <nav class="nav-menu" id="nav-menu">
 
-        <li>
-            <a href="#about">About</a>
-        </li>
+        <a href="#home">Home</a>
 
-        <li>
-            <a href="#skills">Skills</a>
-        </li>
+        <a href="#about">About</a>
 
-        <li>
-            <a href="#projects">Projects</a>
-        </li>
+        <a href="#skills">Skills</a>
 
-        <li>
-            <a href="#contact">Contact</a>
-        </li>
+        <a href="#projects">Projects</a>
 
-    </ul>
+        <a href="#contact">Contact</a>
 
-</nav>
-    </header>
+    </nav>
+
+</header>
 
     <main>
 
@@ -59,7 +63,7 @@
     <div class="hero-content">
         <div class="availability">
     <span></span>
-    Open to opportunities
+    Available for freelance projects
 </div>
 
         <p class="intro">HELLO, I'M</p>
@@ -85,10 +89,9 @@
     </a>
 
     <a
-        href="documents/Joel-Joseph-CV.pdf"
+        href="Documents/Joel-Joseph-CV.pdf"
         class="btn secondary-btn"
-        target="_blank"
-    >
+   download >
         Download CV
     </a>
 
@@ -141,7 +144,7 @@
 
             <p>
                 My current toolkit includes Microsoft Excel,
-                SQL, Python, Tableau and Power BI, with a growing
+                SQL, Python,and Tableau with a growing
                 focus on statistical modeling and data storytelling.
             </p>
 
@@ -200,8 +203,19 @@
         </div>
 
     </div>
+<div class="about-actions">
 
+    <a
+        href="Documents/Joel-Joseph-CV.pdf"
+        class="btn primary-btn"
+        download
+    >
+        Download My CV
+    </a>
+
+</div>
 </section>
+
 
 <section id="skills" class="skills">
 
@@ -254,8 +268,6 @@
             <div class="skill-list">
 
                 <span>Tableau</span>
-
-                <span>Power BI</span>
 
                 <span>Excel Dashboards</span>
 
@@ -440,75 +452,210 @@
 </section>
 
 <section id="contact" class="contact">
-
-    <div class="section-heading">
-        <p>GET IN TOUCH</p>
-        <h2>Let's Work Together</h2>
-    </div>
-
     <div class="contact-content">
 
-        <div class="contact-text">
+<div class="contact-info">
 
-            <h3>Have a project in mind?</h3>
+    <p class="contact-label">
+        GET IN TOUCH
+    </p>
 
-            <p>
-                Whether you need help analyzing data, creating
-                dashboards, or turning your data into meaningful
-                insights, I'd love to hear from you.
-            </p>
+    <h3>
+        Let's Start a Conversation
+    </h3>
 
-            <div class="contact-info">
+    <p class="contact-intro">
+        Whether you have a data analytics project,
+        freelance opportunity, collaboration idea,
+        or simply want to connect, I'd be happy to
+        hear from you.
+    </p>
 
-                <div>
-                    <strong>Email</strong>
-                    <p>zichatjoel2017@gmail.com</p>
-                </div>
 
-                <div>
-                    <strong>GitHub</strong>
-                    <p>github.com/JoelJoseph1234</p>
-                </div>
+    <div class="contact-details">
 
-                <div>
-                    <strong>LinkedIn</strong>
-                    <p>linkedin.com/in/yourusername</p>
-                </div>
+        <!-- Email -->
+
+        <a
+            href="mailto:zichatjoel2017@gmail.com"
+            class="contact-item"
+        >
+
+            <span class="contact-icon">
+                ✉
+            </span>
+
+            <div>
+
+                <small>Email</small>
+
+                <span>
+                    zichatjoel2017@gmail.com
+                </span>
 
             </div>
 
+        </a>
+
+
+        <!-- GitHub -->
+
+        <a
+            href="JoelJoseph1234/github.io"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-item"
+        >
+
+            <span class="contact-icon">
+                ◉
+            </span>
+
+            <div>
+
+                <small>GitHub</small>
+
+                <span>
+                    View My Projects
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- LinkedIn -->
+
+        <a
+            href="YOUR-LINKEDIN-URL"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-item"
+        >
+
+            <span class="contact-icon">
+                in
+            </span>
+
+            <div>
+
+                <small>LinkedIn</small>
+
+                <span>
+                    Connect With Me
+                </span>
+
+            </div>
+
+        </a>
+
+    </div>
+
+
+    <div class="availability-card">
+
+        <span class="availability-dot"></span>
+
+        <div>
+
+            <strong>
+               Available for freelance projects
+            </strong>
+
+            <p>
+                Available for data analytics,
+                freelance and collaboration opportunities.
+            </p>
+
         </div>
 
+    </div>
 
-        <form class="contact-form">
+</div>
 
-            <input
-                type="text"
-                placeholder="Your Name"
-                required
+
+
+        <form
+            class="contact-form"
+            id="contact-form"
+            action="https://formspree.io/f/mppaddzk"
+            method="POST"
+        >
+
+            <div class="form-group">
+
+                <label for="name">Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="email">Email</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="subject">Subject</label>
+
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="What is this about?"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="message">Message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="7"
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="btn primary-btn"
             >
-
-            <input
-                type="email"
-                placeholder="Your Email"
-                required
-            >
-
-            <input
-                type="text"
-                placeholder="Subject"
-                required
-            >
-
-            <textarea
-                placeholder="Your Message"
-                rows="6"
-                required
-            ></textarea>
-
-            <button type="submit">
                 Send Message
             </button>
+
+
+            <div
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+            ></div>
 
         </form>
 
@@ -519,28 +666,90 @@
     </main>
 
     
-    <footer>
+<footer class="footer">
 
     <div class="footer-content">
 
-        <h2>Joe The Analyst</h2>
+        <!-- Brand -->
 
-        <p>
-            Data Analyst | Turning Data Into Insights
-        </p>
+        <div class="footer-brand">
+
+<a href="index.html" class="footer-logo">
+    <img
+        src="Images/logo.png"
+        alt="Joe Analytics logo"
+    >
+</a>
+
+            <p>
+                Data Analyst focused on turning data
+                into meaningful insights.
+            </p>
+
+        </div>
+
+
+        <!-- Quick Links -->
 
         <div class="footer-links">
 
+            <h3>Quick Links</h3>
+
             <a href="#home">Home</a>
+
             <a href="#about">About</a>
+
+            <a href="#skills">Skills</a>
+
             <a href="#projects">Projects</a>
+
             <a href="#contact">Contact</a>
 
         </div>
 
-        <p class="copyright">
+
+        <!-- Connect -->
+
+        <div class="footer-links">
+
+            <h3>Connect</h3>
+
+            <a
+                href="mailto:zichatjoel2017.com"
+            >
+                Email
+            </a>
+
+            <a
+                href="JoelJoseph1234/GitHub.io"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                GitHub
+            </a>
+
+            <a
+                href="YOUR-LINKEDIN-URL"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                LinkedIn
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
             © 2026 Joel Joseph. All rights reserved.
         </p>
+
+        <a href="#home" class="back-to-top">
+            Back to top ↑
+        </a>
 
     </div>
 

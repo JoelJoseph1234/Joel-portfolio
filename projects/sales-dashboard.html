@@ -5,35 +5,61 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
 
-    <title>Sales Performance Dashboard | Joel Joseph</title>
+    <meta
+        name="description"
+        content="Sales Performance Dashboard project by Joel Joseph."
+    >
 
-    <link rel="stylesheet" href="../Style.css">
+    <title>
+        Sales Performance Dashboard | Joel Joseph
+    </title>
+    
+    <link
+    rel="icon"
+    type="image/png"
+    href="../images/logo.png"
+>
+
+    <link
+        rel="stylesheet"
+        href="../style.css"
+    >
 
 </head>
 
+
 <body>
 
-    <header>
 
-        <nav>
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
 
-            <h2>Joe The Analyst</h2>
+    <header class="navbar">
 
-            <a href="../index.html" class="back-home">
+<a href="../index.html" class="logo">
+    <img
+        src="../images/logo.png"
+        alt="Joe Analytics logo"
+    >
+</a>
+<a href="../index.html" class="back-home">
                 ← Home
             </a>
-
-        </nav>
-
     </header>
 
 
-    <main>
 
-        <!-- Project Hero -->
+    <!-- =========================
+         PROJECT HERO
+    ========================== -->
+
+    <main>
 
         <section class="project-detail-hero">
 
@@ -51,10 +77,13 @@
                 products, regions and customer segments.
             </p>
 
+
             <div class="project-tools">
 
                 <span>Excel</span>
+
                 <span>Tableau</span>
+
                 <span>Data Visualization</span>
 
             </div>
@@ -62,329 +91,508 @@
         </section>
 
 
-        <!-- Project Overview -->
 
-<section class="project-detail">
+        <!-- =========================
+             PROJECT CONTENT
+        ========================== -->
 
-    <!-- Dashboard -->
+        <section class="project-detail">
 
-<div class="project-image-large">
 
-    <img
-        src="../Images/sales-dashboard.png"
-        alt="Sales Performance Dashboard created by Joel Joseph"
-        id="dashboard-image"
-    >
+            <!-- Dashboard Preview -->
 
-</div>
+            <div class="project-image-large">
 
+                <img
+                    src="../images/sales-dashboard.png"
+                    alt="Sales Performance Dashboard created by Joel Joseph"
+                    id="dashboard-image"
+                >
 
-    <!-- Project Overview -->
+            </div>
 
-    <div class="detail-section">
 
-        <h2>Project Overview</h2>
 
-        <p>
-            This project analyzes sales data to understand
-            revenue, profitability, product performance,
-            regional performance, customer segments and
-            sales trends.
-        </p>
+            <!-- Project Overview -->
 
-        <p>
-            The goal was to transform raw sales data into an
-            interactive dashboard that allows business users
-            to monitor performance and identify important
-            trends quickly.
-        </p>
+            <div class="detail-section">
 
-    </div>
+                <h2>
+                    Project Overview
+                </h2>
 
+                <p>
+                    This project analyzes sales data to understand
+                    revenue, profitability, product performance,
+                    regional performance, customer segments and
+                    sales trends.
+                </p>
 
-    <!-- Business Problem -->
+                <p>
+                    The goal was to transform raw sales data into
+                    an interactive dashboard that allows business
+                    users to monitor performance and identify
+                    important trends quickly.
+                </p>
 
-    <div class="detail-section">
+            </div>
 
-        <h2>Business Problem</h2>
 
-        <p>
-            Businesses generate large amounts of sales data,
-            but raw data alone does not provide an easy way
-            to understand performance.
-        </p>
 
-        <p>
-            The objective of this analysis was to answer
-            important business questions and present the
-            results through an interactive dashboard.
-        </p>
+            <!-- Business Problem -->
 
-    </div>
+            <div class="detail-section">
 
+                <h2>
+                    Business Problem
+                </h2>
 
-    <!-- Dataset -->
+                <p>
+                    Businesses generate large amounts of sales data,
+                    but raw data alone does not provide an easy way
+                    to understand performance.
+                </p>
 
-    <div class="detail-section">
+                <p>
+                    The objective of this analysis was to answer
+                    important business questions and present the
+                    results through an interactive dashboard.
+                </p>
 
-        <h2>Dataset</h2>
+            </div>
 
-        <p>
-            The dataset contains sales transactions with
-            information about products, sales representatives,
-            regions, customers, quantities, prices, costs,
-            discounts, payment methods and sales channels.
-        </p>
 
-        <ul>
 
-            <li>Product ID</li>
+            <!-- Dataset -->
 
-            <li>Sale Date</li>
+            <div class="detail-section">
 
-            <li>Sales Representative</li>
+                <h2>
+                    Dataset
+                </h2>
 
-            <li>Region</li>
+                <p>
+                    The dataset contains sales transactions with
+                    information about products, sales representatives,
+                    regions, customers, quantities, prices, costs,
+                    discounts, payment methods and sales channels.
+                </p>
 
-            <li>Sales Amount</li>
+                <ul>
 
-            <li>Quantity Sold</li>
+                    <li>Product ID</li>
 
-            <li>Product Category</li>
+                    <li>Sale Date</li>
 
-            <li>Unit Cost</li>
+                    <li>Sales Representative</li>
 
-            <li>Unit Price</li>
+                    <li>Region</li>
 
-            <li>Customer Type</li>
+                    <li>Sales Amount</li>
 
-            <li>Discount</li>
+                    <li>Quantity Sold</li>
 
-            <li>Payment Method</li>
+                    <li>Product Category</li>
 
-            <li>Sales Channel</li>
+                    <li>Unit Cost</li>
 
-        </ul>
+                    <li>Unit Price</li>
 
-    </div>
+                    <li>Customer Type</li>
 
+                    <li>Discount</li>
 
-    <!-- Data Cleaning -->
+                    <li>Payment Method</li>
 
-    <div class="detail-section">
+                    <li>Sales Channel</li>
 
-        <h2>Data Cleaning & Preparation</h2>
+                </ul>
 
-        <p>
-            Before analyzing the data, I prepared the dataset
-            to improve its consistency and reliability.
-        </p>
+            </div>
 
-        <ul>
 
-            <li>Checked for missing values.</li>
 
-            <li>Checked for duplicate records.</li>
+            <!-- Data Cleaning -->
 
-            <li>Verified data types.</li>
+            <div class="detail-section">
 
-            <li>Standardized date fields.</li>
+                <h2>
+                    Data Cleaning & Preparation
+                </h2>
 
-            <li>Checked numerical fields for inconsistencies.</li>
+                <p>
+                    Before analyzing the data, I prepared the dataset
+                    to improve its consistency and reliability.
+                </p>
 
-            <li>Created calculated fields required for analysis.</li>
+                <ul>
 
-        </ul>
+                    <li>
+                        Checked for missing values.
+                    </li>
 
-    </div>
+                    <li>
+                        Checked for duplicate records.
+                    </li>
 
+                    <li>
+                        Verified data types.
+                    </li>
 
-    <!-- Analysis -->
+                    <li>
+                        Standardized date fields.
+                    </li>
 
-    <div class="detail-section">
+                    <li>
+                        Checked numerical fields for inconsistencies.
+                    </li>
 
-        <h2>Analysis</h2>
+                    <li>
+                        Created calculated fields required for analysis.
+                    </li>
 
-        <p>
-            I analyzed the dataset from several business
-            perspectives.
-        </p>
+                </ul>
 
-        <ul>
+            </div>
 
-            <li>
-                Revenue performance over time.
-            </li>
 
-            <li>
-                Profitability across products.
-            </li>
 
-            <li>
-                Sales performance by region.
-            </li>
+            <!-- Analysis -->
 
-            <li>
-                Product category performance.
-            </li>
+            <div class="detail-section">
 
-            <li>
-                Customer type performance.
-            </li>
+                <h2>
+                    Analysis
+                </h2>
 
-            <li>
-                Sales channel performance.
-            </li>
+                <p>
+                    I analyzed the dataset from several business
+                    perspectives.
+                </p>
 
-        </ul>
+                <ul>
 
-    </div>
+                    <li>
+                        Revenue performance over time.
+                    </li>
 
+                    <li>
+                        Profitability across products.
+                    </li>
 
-    <!-- Dashboard -->
+                    <li>
+                        Sales performance by region.
+                    </li>
 
-    <div class="detail-section">
+                    <li>
+                        Product category performance.
+                    </li>
 
-        <h2>Dashboard</h2>
+                    <li>
+                        Customer type performance.
+                    </li>
 
-        <p>
-            The final dashboard brings the analysis together
-            using KPI cards, charts, filters and interactive
-            visualizations.
-        </p>
+                    <li>
+                        Sales channel performance.
+                    </li>
 
-    </div>
+                </ul>
 
+            </div>
 
-    <!-- Key Insights -->
 
-    <div class="detail-section">
 
-        <h2>Key Insights</h2>
+            <!-- Dashboard -->
 
-        <p>
-            The analysis revealed differences in performance
-            across products, regions and customer segments.
-        </p>
+            <div class="detail-section">
 
-        <p>
-            The dashboard makes it easier to identify the
-            highest-performing categories, understand sales
-            trends and monitor profitability.
-        </p>
+                <h2>
+                    Dashboard
+                </h2>
 
-    </div>
+                <p>
+                    The final dashboard brings the analysis together
+                    using KPI cards, charts, filters and interactive
+                    visualizations.
+                </p>
 
+            </div>
 
-    <!-- Recommendations -->
 
-    <div class="detail-section">
 
-        <h2>Recommendations</h2>
+            <!-- Key Insights -->
 
-        <ul>
+            <div class="detail-section">
 
-            <li>
-                Focus on high-performing product categories.
-            </li>
+                <h2>
+                    Key Insights
+                </h2>
 
-            <li>
-                Investigate underperforming regions and
-                products.
-            </li>
+                <p>
+                    The analysis revealed differences in performance
+                    across products, regions and customer segments.
+                </p>
 
-            <li>
-                Monitor profitability alongside revenue.
-            </li>
+                <p>
+                    The dashboard makes it easier to identify the
+                    highest-performing categories, understand sales
+                    trends and monitor profitability.
+                </p>
 
-            <li>
-                Evaluate the effectiveness of discounts
-                and sales channels.
-            </li>
+            </div>
 
-        </ul>
 
-    </div>
 
+            <!-- Recommendations -->
 
-    <!-- Tools -->
+            <div class="detail-section">
 
-    <div class="detail-section">
+                <h2>
+                    Recommendations
+                </h2>
 
-        <h2>Tools Used</h2>
+                <ul>
 
-        <div class="project-tools">
+                    <li>
+                        Focus on high-performing product categories.
+                    </li>
 
-            <span>Microsoft Excel</span>
+                    <li>
+                        Investigate underperforming regions and
+                        products.
+                    </li>
 
-            <span>Tableau</span>
+                    <li>
+                        Monitor profitability alongside revenue.
+                    </li>
 
-            <span>PivotTables</span>
+                    <li>
+                        Evaluate the effectiveness of discounts
+                        and sales channels.
+                    </li>
 
-            <span>Data Cleaning</span>
+                </ul>
 
-            <span>Data Visualization</span>
+            </div>
 
-        </div>
 
-    </div>
 
+            <!-- Tools -->
 
-    <!-- Project Links -->
+            <div class="detail-section">
 
-    <div class="project-actions">
+                <h2>
+                    Tools Used
+                </h2>
 
-        <a href="#" class="btn primary-btn">
-            View Dashboard
-        </a>
 
-<a href="https://github.com/JoelJoseph1234/DataAnalysisPortfolio"
-   class="btn secondary-btn"
-   target="_blank">
-    View on GitHub
-</a>
+                <div class="project-tools">
 
-    </div>
+                    <span>
+                        Microsoft Excel
+                    </span>
 
-</section>
+                    <span>
+                        Tableau
+                    </span>
+
+                    <span>
+                        PivotTables
+                    </span>
+
+                    <span>
+                        Data Cleaning
+                    </span>
+
+                    <span>
+                        Data Visualization
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Project Links -->
+
+            <div class="project-actions">
+
+                <a
+                    href="../images/sales-dashboard.png"
+                    class="btn primary-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View Dashboard
+                </a>
+
+
+                <a
+                    href="https://github.com/JoelJoseph1234/DataAnalysisPortfolio"
+                    class="btn secondary-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View on GitHub
+                </a>
+
+            </div>
+
+        </section>
 
     </main>
 
 
-    <footer>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
 
         <div class="footer-content">
 
-            <h2>Joe The Analyst</h2>
+
+            <!-- Brand -->
+
+            <div class="footer-brand">
+
+<a href="../index.html" class="footer-logo">
+    <img
+        src="../images/logo.png"
+        alt="Joe Analytics logo"
+    >
+</a>
+
+                <p>
+                    Data Analyst focused on turning data
+                    into meaningful insights.
+                </p>
+
+            </div>
+
+
+
+            <!-- Quick Links -->
+
+            <div class="footer-links">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="../index.html#home">
+                    Home
+                </a>
+
+                <a href="../index.html#about">
+                    About
+                </a>
+
+                <a href="../index.html#skills">
+                    Skills
+                </a>
+
+                <a href="../index.html#projects">
+                    Projects
+                </a>
+
+                <a href="../index.html#contact">
+                    Contact
+                </a>
+
+            </div>
+
+
+
+            <!-- Connect -->
+
+            <div class="footer-links">
+
+                <h3>
+                    Connect
+                </h3>
+
+                <a href="mailto:YOUR-EMAIL@example.com">
+                    Email
+                </a>
+
+                <a
+                    href="YOUR-GITHUB-URL"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+                </a>
+
+                <a
+                    href="YOUR-LINKEDIN-URL"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Footer Bottom -->
+
+        <div class="footer-bottom">
 
             <p>
-                Data Analyst | Turning Data Into Insights
-            </p>
-
-            <p class="copyright">
                 © 2026 Joel Joseph. All rights reserved.
             </p>
+
+            <a
+                href="../index.html"
+                class="back-to-top"
+            >
+                Back to top ↑
+            </a>
 
         </div>
 
     </footer>
-    <!-- Dashboard Lightbox -->
 
-<div class="lightbox" id="lightbox">
 
-    <button class="lightbox-close" id="lightbox-close">
-        &times;
-    </button>
 
-    <img
-        id="lightbox-image"
-        src=""
-        alt="Expanded dashboard"
+    <!-- =========================
+         DASHBOARD LIGHTBOX
+    ========================== -->
+
+    <div
+        class="lightbox"
+        id="lightbox"
     >
 
-</div>
+        <button
+            class="lightbox-close"
+            id="lightbox-close"
+            aria-label="Close image"
+        >
+            &times;
+        </button>
 
-<script src="../script.js"></script>
+
+        <img
+            id="lightbox-image"
+            src=""
+            alt="Expanded sales dashboard"
+        >
+
+    </div>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="../script.js"></script>
+
 </body>
 
 </html>
