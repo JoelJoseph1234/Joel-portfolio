@@ -1107,6 +1107,131 @@ section {
 
     font-weight: bold;
 }
+/* =========================
+   PROJECTS
+========================= */
+.projects{
+    padding: 100px 5%;
+}
+.section-header{
+    max-width: 750px;
+    margin: 0 auto 60px;
+    text-align: center;
+
+}
+.section-subtitle{
+font-size: 13px;
+font-weight: 700;
+letter-spacing: 2px;
+margin-bottom: 12px;
+}
+
+.section-header h2{
+    font-size: clamp(32px, 5vw,48px);
+    margin-bottom: 20px;
+}
+
+.section-header > p:last-child{
+    line-height: 1.8;
+}
+/* =========================
+   PROJECTs GRID
+========================= */
+.projects-grid{
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+/* =========================
+   PROJECTs CARD
+========================= */
+.project-card{
+    overflow: hidden;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.03);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover{
+    transform: translateY(-8px);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* =========================
+   PROJECTs  IMAGE
+========================= */
+.project-card-image{
+    width: 100%;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+}
+.project-card-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+.project-card:hover
+.project-card-image img{
+    transform: scale(1.04);
+}
+
+/* =========================
+   PROJECTs  CONTENT
+========================= */
+.project-card-content{
+    padding: 25px;
+}
+.project-category{
+    padding: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.project-card h3{
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.project-card-content>p:not(.project-category){
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   PROJECTs  LINKS
+========================= */
+.project-link{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.project-link scan{
+    transition: tranform 0.2s ease;
+}
+.project-link:hover span{
+    transform: translateX(5px);
+}
+
+/* =========================
+   PROJECTs  LINKS
+========================= */
+.project-placeholder{
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+
 
 /* =========================
    PROFILE IMAGE LIGHTBOX
@@ -1603,6 +1728,25 @@ section {
 
 .about-highlights {
     grid-template-columns: 1fr;
+}
+
+/*    Project     */
+.project{
+    padding: 70px 20px;
+}
+.section-header{
+    margin-bottom: 40px;
+}
+.projects-grid{
+    grid-template-columns: 1fr;
+}
+
+.project-card h3{
+    font-size: 21px;
+}
+
+.project-card-content{
+    padding: 22px;
 }
     /* About */
 
