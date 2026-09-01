@@ -1,0 +1,19 @@
+<svg width="560" height="160" viewBox="0 0 560 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Joe Analytics logo</title>
+  <desc id="desc">J monogram mark with the wordmark Joe Analytics, for use on dark backgrounds.</desc>
+
+  <g transform="translate(10,10) scale(0.7)">
+    <rect x="44" y="64" width="14" height="16" rx="4" fill="#2DD4BF"/>
+    <rect x="64" y="52" width="14" height="28" rx="4" fill="#2DD4BF"/>
+    <rect x="84" y="38" width="14" height="42" rx="4" fill="#2DD4BF"/>
+    <circle cx="91" cy="38" r="7" fill="#FBBF24"/>
+    <path d="M 108 54 L 108 116 C 108 136 94 148 74 148 C 60 148 50 142 45 130"
+          fill="none" stroke="#F5F7FA" stroke-width="18"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="180" y="82" font-family="'Space Grotesk', 'Sora', 'Inter', sans-serif"
+        font-size="42" font-weight="700" fill="#F5F7FA" letter-spacing="0.2">Joe</text>
+  <text x="180" y="118" font-family="'Space Grotesk', 'Sora', 'Inter', sans-serif"
+        font-size="24" font-weight="500" fill="#8B95AC" letter-spacing="0.5">Analytics</text>
+</svg>
